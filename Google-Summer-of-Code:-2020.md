@@ -1,5 +1,4 @@
 # Suggested GSoC project proposals
-**To any potential mentors, please add your projects here**
 
 # Cadmium
 Potential mentors: Gabriel Wainer, Damian Vicino, Cristina Ruiz, Laouen Belloli
