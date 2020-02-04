@@ -11,4 +11,9 @@ Since the inception of CD++ simulator in 1998, we run a long way leading to the 
 Currently our development is centerred in Cadmium Simulator, a Modern C++ (c++17) highly efficient simulator mostly based in Template Meta Programming. 
 
 ## Google Summer of Code with SimulationEverywhere
+We are applying to join GSOC this year: https://summerofcode.withgoogle.com/
+
+Accepted orgs are going to be announced February 20th, 2020. However, it is not early to start thinking in proposals. We recommend students to make proposals based in the Boost Libraries template: https://github.com/boostorg/boost/wiki/Google-Summer-of-Code%3A-Submission-Template
+
+We created a few example of possible projects we looking forward to mentor this year, but we will work on getting any proposal related to any of our project to be considered
 * [Read our projects' proposals for 2020](Google-Summer-of-Code%3A-2020)
