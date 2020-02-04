@@ -1,0 +1,1 @@
+The best way to connect to us is joining our development channels in Zulip or Slack, to get an invitation, please ping @cruizm or @sdavtaker here in GitHub.
